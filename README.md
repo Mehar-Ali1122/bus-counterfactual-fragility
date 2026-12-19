@@ -1,5 +1,7 @@
 # Counterfactual fragility as a misclassification signal in breast ultrasound classifiers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25411356.svg)](https://doi.org/10.5281/zenodo.25411356)
+
 Code, result tables and figures for the study *Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: valid but redundant under internal and external validation*.
 
 Mehar Ali, Saira Khan, Rafia Akram, Muhammad Ahsan Iftikhar
@@ -70,7 +72,11 @@ Software versions of the reported runs are in `environment/` and summarised in `
 
 ## Citation
 
-If you use this code or the results, please cite the archived release (see `CITATION.cff`; the DOI will be added after archiving on Zenodo) and the datasets listed in [DATA.md](DATA.md).
+If you use this code or the results, please cite the archived release and the datasets listed in [DATA.md](DATA.md):
+
+Ali M, Khan S, Akram R, Iftikhar MA. Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25411356
+
+Machine-readable citation metadata is in `CITATION.cff`.
 
 ## Licence
 

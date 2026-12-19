@@ -3,6 +3,7 @@ message: "If you use this code or these results, please cite them as below."
 type: software
 title: "Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results"
 version: 1.0.0
+doi: 10.5281/zenodo.25411356
 date-released: 2026-12-19
 license: MIT
 repository-code: "https://github.com/Mehar-Ali1122/bus-counterfactual-fragility"
