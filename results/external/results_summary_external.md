@@ -1,0 +1,41 @@
+# Automatic results summary: external validation
+
+- BUS-BRA: 1875 images from 1064 patients; malignant 607 images (342 patients); devices 4. Paper counts: {"images": 1875, "patients": 1064, "benign_patients": 722, "malignant_patients": 342}.
+- BrEaST: 256 images from 256 patients; malignant 98 images (98 patients); devices 1. Paper counts: {"images": 256, "patients": 256, "benign": 154, "malignant": 98, "normal": 4}.
+- Overlap BUS-BRA: 0 near-copy pairs with BreastMNIST (max r 0.900); 0 within-set pairs (0 same patient, 0 label-conflicting).
+- Overlap BrEaST: 0 near-copy pairs with BreastMNIST (max r 0.865); 0 within-set pairs (0 same patient, 0 label-conflicting).
+- Classification CNN on BUS-BRA: AUROC 0.691 ± 0.039, balanced accuracy 0.580 ± 0.031, sensitivity 0.199, specificity 0.961, ECE 0.260, error rate 0.286 (5 seeds).
+- Classification ProtoNet on BUS-BRA: AUROC 0.590 ± 0.048, balanced accuracy 0.559 ± 0.031, sensitivity 0.301, specificity 0.816, ECE 0.259, error rate 0.351 (5 seeds).
+- Classification ViT on BUS-BRA: AUROC 0.781 ± 0.026, balanced accuracy 0.695 ± 0.023, sensitivity 0.525, specificity 0.865, ECE 0.177, error rate 0.245 (5 seeds).
+- Classification CNN on BrEaST: AUROC 0.711 ± 0.033, balanced accuracy 0.621 ± 0.040, sensitivity 0.371, specificity 0.870, ECE 0.275, error rate 0.321 (5 seeds).
+- Classification ProtoNet on BrEaST: AUROC 0.650 ± 0.037, balanced accuracy 0.609 ± 0.021, sensitivity 0.402, specificity 0.815, ECE 0.261, error rate 0.343 (5 seeds).
+- Classification ViT on BrEaST: AUROC 0.755 ± 0.018, balanced accuracy 0.675 ± 0.024, sensitivity 0.598, specificity 0.752, ECE 0.220, error rate 0.307 (5 seeds).
+- Classification CNN on internal: AUROC 0.928 ± 0.012, balanced accuracy 0.848 ± 0.031, sensitivity 0.844, specificity 0.853, ECE 0.079, error rate 0.149 (5 seeds).
+- Classification ProtoNet on internal: AUROC 0.755 ± 0.069, balanced accuracy 0.697 ± 0.031, sensitivity 0.668, specificity 0.726, ECE 0.194, error rate 0.290 (5 seeds).
+- Classification ViT on internal: AUROC 0.923 ± 0.029, balanced accuracy 0.829 ± 0.047, sensitivity 0.810, specificity 0.848, ECE 0.101, error rate 0.162 (5 seeds).
+- Error detection CNN/BUS-BRA (AUROC, mean of seeds): margin 0.652, ensemble std 0.681, trust score 0.624, flip cost 0.694, combined base 0.677, combined base + CF 0.705, TTA std 0.650, kNN distance 0.629, dispersion 0.662.
+- Error detection ProtoNet/BUS-BRA (AUROC, mean of seeds): margin 0.581, ensemble std 0.576, trust score 0.657, flip cost 0.599, combined base 0.668, combined base + CF 0.669, TTA std 0.612, kNN distance 0.527, dispersion 0.507.
+- Error detection ViT/BUS-BRA (AUROC, mean of seeds): margin 0.626, ensemble std 0.686, trust score 0.686, flip cost 0.678, combined base 0.735, combined base + CF 0.738, TTA std 0.670, kNN distance 0.635, dispersion 0.583.
+- Error detection CNN/BrEaST (AUROC, mean of seeds): margin 0.661, ensemble std 0.665, trust score 0.642, flip cost 0.690, combined base 0.652, combined base + CF 0.657, TTA std 0.657, kNN distance 0.625, dispersion 0.615.
+- Error detection ProtoNet/BrEaST (AUROC, mean of seeds): margin 0.598, ensemble std 0.637, trust score 0.642, flip cost 0.610, combined base 0.686, combined base + CF 0.687, TTA std 0.649, kNN distance 0.561, dispersion 0.527.
+- Error detection ViT/BrEaST (AUROC, mean of seeds): margin 0.601, ensemble std 0.657, trust score 0.675, flip cost 0.608, combined base 0.685, combined base + CF 0.676, TTA std 0.671, kNN distance 0.628, dispersion 0.588.
+- Error detection CNN/internal (AUROC, mean of seeds): margin 0.830, ensemble std 0.869, trust score 0.883, flip cost 0.797, combined base 0.889, combined base + CF 0.886, TTA std 0.837, kNN distance 0.799, dispersion 0.717.
+- Error detection ProtoNet/internal (AUROC, mean of seeds): margin 0.597, ensemble std 0.609, trust score 0.792, flip cost 0.712, combined base 0.811, combined base + CF 0.823, TTA std 0.655, kNN distance 0.581, dispersion 0.450.
+- Error detection ViT/internal (AUROC, mean of seeds): margin 0.690, ensemble std 0.874, trust score 0.917, flip cost 0.741, combined base 0.921, combined base + CF 0.920, TTA std 0.851, kNN distance 0.820, dispersion 0.655.
+- H1/H2 external, all sets (primary external test): 18 settings; H1 flip-cost CI above 0.5 in 18/18; mean ΔAUROC +0.005 (Wilcoxon p = 0.123), CI above 0 in 3, below 0 in 1; Spearman ρ(margin AUROC, ΔAUROC) = 0.333 (95% CI -0.124 to 0.763, p = 0.176).
+- H1/H2 internal only: 9 settings; H1 flip-cost CI above 0.5 in 9/9; mean ΔAUROC +0.003 (Wilcoxon p = 0.629), CI above 0 in 0, below 0 in 1; Spearman ρ(margin AUROC, ΔAUROC) = -0.167 (95% CI -0.930 to 0.632, p = 0.668).
+- H1/H2 BUS-BRA only: 9 settings; H1 flip-cost CI above 0.5 in 9/9; mean ΔAUROC +0.011 (Wilcoxon p = 0.00586), CI above 0 in 3, below 0 in 0; Spearman ρ(margin AUROC, ΔAUROC) = 0.817 (95% CI 0.217 to 0.983, p = 0.00722).
+- H1/H2 BrEaST only: 9 settings; H1 flip-cost CI above 0.5 in 9/9; mean ΔAUROC -0.001 (Wilcoxon p = 0.674), CI above 0 in 0, below 0 in 1; Spearman ρ(margin AUROC, ΔAUROC) = 0.083 (95% CI -0.705 to 0.740, p = 0.831).
+- H2 pooled: 36 internal-run settings + external (secondary; different VAE runs): 54 settings; mean ΔAUROC +0.001 (Wilcoxon p = 0.739), CI above 0 in 4, below 0 in 3; Spearman ρ(margin AUROC, ΔAUROC) = 0.134 (95% CI -0.133 to 0.380, p = 0.333).
+- Reproducibility (internal set, this VAE vs internal run): errors identical in 9/9 settings; Spearman of flip cost old vs new median 0.928; flip-cost AUROC internal run 0.741 vs this VAE 0.750 (mean of settings).
+- Sensitivity, one image per patient (mean AUROC over settings): BUS-BRA TTA std 0.644; BUS-BRA dispersion 0.590; BUS-BRA ensemble std 0.646; BUS-BRA flip cost 0.665; BUS-BRA kNN distance 0.602; BUS-BRA margin 0.612; BUS-BRA plausible flip cost 0.635; BUS-BRA trust score 0.657.
+- Shift descriptors BUS-BRA/CNN: error rate 0.291, mean kNN distance 0.675, no valid counterfactual 22.6%, VAE reconstruction MSE 0.0084.
+- Shift descriptors BUS-BRA/ProtoNet: error rate 0.340, mean kNN distance 0.107, no valid counterfactual 4.1%, VAE reconstruction MSE 0.0084.
+- Shift descriptors BUS-BRA/ViT: error rate 0.251, mean kNN distance 0.650, no valid counterfactual 5.3%, VAE reconstruction MSE 0.0084.
+- Shift descriptors BrEaST/CNN: error rate 0.324, mean kNN distance 0.682, no valid counterfactual 18.8%, VAE reconstruction MSE 0.0076.
+- Shift descriptors BrEaST/ProtoNet: error rate 0.344, mean kNN distance 0.106, no valid counterfactual 0.8%, VAE reconstruction MSE 0.0076.
+- Shift descriptors BrEaST/ViT: error rate 0.311, mean kNN distance 0.667, no valid counterfactual 3.6%, VAE reconstruction MSE 0.0076.
+- Shift descriptors internal/CNN: error rate 0.149, mean kNN distance 0.602, no valid counterfactual 17.1%, VAE reconstruction MSE 0.0067.
+- Shift descriptors internal/ProtoNet: error rate 0.327, mean kNN distance 0.109, no valid counterfactual 0.2%, VAE reconstruction MSE 0.0067.
+- Shift descriptors internal/ViT: error rate 0.175, mean kNN distance 0.595, no valid counterfactual 14.1%, VAE reconstruction MSE 0.0067.
+- Smoke test: False.

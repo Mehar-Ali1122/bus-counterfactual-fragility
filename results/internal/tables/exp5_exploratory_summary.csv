@@ -1,0 +1,2 @@
+rho_base_auroc_delta,p_rho_base_auroc_delta,mean_delta_with_score,median_delta_with_score,mean_no_cf_rate_clean,mean_flip_cost_auroc_valid_cf,mean_margin_auroc_valid_cf,median_delta_ci_width
+-0.1032241459116709,0.549112187591253,-0.0001263376628265077,-0.0029131558251882517,0.10822510822510822,0.6735662211911819,0.64666559973911,0.025499359462245453

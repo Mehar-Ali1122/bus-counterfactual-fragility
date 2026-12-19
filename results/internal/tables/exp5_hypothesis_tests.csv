@@ -1,0 +1,2 @@
+n_settings,spearman_rho,spearman_p,rho_ci_lo,rho_ci_hi,mean_delta,median_delta,wilcoxon_p_delta_gt0,settings_delta_ci_above0,settings_delta_ci_below0,settings_flipcost_ci_above_chance,settings_flipcost_total,rho_CNN,mean_delta_CNN,rho_ProtoNet,mean_delta_ProtoNet,rho_ViT,mean_delta_ViT
+36,0.30246476669878625,0.07297249006177882,-0.06272898589186222,0.6271871576306015,-0.000219218008960446,-0.0022694792202595515,0.9681215804152152,1,2,31,36,0.30069930069930073,-0.0018976730868532632,0.16783216783216784,0.005401697303958342,0.7062937062937064,-0.004161678243986416

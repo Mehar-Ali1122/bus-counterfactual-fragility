@@ -1,0 +1,199 @@
+config: {"img_size": 128, "archs": ["CNN", "ViT", "ProtoNet"], "seeds": [0, 1, 2, 3, 4], "cf_seeds": [0, 1, 2], "split_seed": 2027, "split_max_dev": 0.02, "pretrained": true, "vit_name": "vit_tiny_patch16_224.augreg_in21k_ft_in1k", "batch_size": 32, "lr": 0.0003, "lr_vit": 0.0001, "weight_decay": 0.0001, "weight_decay_vit": 0.05, "epochs_cnn": 40, "patience": 8, "protos_per_class": 10, "proto_dim": 128, "epochs_proto_warm": 5, "epochs_proto_joint": 35, "epochs_proto_last": 15, "n_boot": 1000, "dup_thresh": 0.98, "thumb": 64, "mark_labels_path": "/content/drive/MyDrive/BUS_mark_labels.csv", "mark_rater": "rater1", "vae_latent": 64, "vae_epochs": 150, "ae_latent": 32, "ae_epochs": 60, "cf_archs": ["CNN", "ProtoNet"], "cf_n_queries": 60, "cf_k": 3, "nsga_pop": 64, "nsga_gens": 40, "nsga_sigma0": 0.5, "nsga_mut_sigma": 0.25, "adam_steps": 200, "adam_lr": 0.05, "shift_lam_max": 6.0, "shift_steps": 61, "knn_k": 5, "fd_pop": 56, "fd_gens": 35, "plaus_tau": 1.0, "tta_n": 8, "feat_k": 5, "cv_folds": 5, "cv_repeats": 10, "corruptions": {"speckle": 0.2, "blur": 1.5, "low contrast": 0.5}, "out_dir": "/content/drive/MyDrive/BUS_results_v2_rerun"}
+label metadata: {'0': 'malignant', '1': 'normal, benign'} -> malignant index 0
+train: n=546  malignant=147 (26.9%)  shape=(546, 128, 128)
+val: n=78  malignant=21 (26.9%)  shape=(78, 128, 128)
+test: n=156  malignant=42 (26.9%)  shape=(156, 128, 128)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/dup_pairs.csv (102 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/dup_summary.csv (6 rows)
+official test images with a near-duplicate in train: 25 / 156
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/dup_pairs.png (+ .pdf)
+mark labels: 780 images labelled (100.0%); marks=206, none=574, unsure=0 | used: True
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/marks_by_class.csv (2 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/mark_label_examples.png (+ .pdf)
+duplicate groups with >1 image: 74 | label-conflicting groups removed: 3 (7 images)
+dedup split: overall malignant prevalence 0.268; train 0.268, val 0.269, test 0.266 (max deviation 0.002)
+official {'train': (546, 147), 'val': (78, 21), 'test': (156, 42)}
+dedup {'train': (541, 145), 'val': (78, 21), 'test': (154, 41)}
+  CNN official s0: best val AUROC=0.988 after 29 epochs
+  ViT official s0: best val AUROC=0.990 after 16 epochs
+  Proto warm official s0: best val AUROC=0.743 after 5 epochs
+  Proto joint official s0: best val AUROC=0.871 after 11 epochs
+  Proto after push official s0: val AUROC=0.706
+  Proto last official s0: best val AUROC=0.795 after 15 epochs
+  CNN official s1: best val AUROC=0.977 after 22 epochs
+  ViT official s1: best val AUROC=0.977 after 14 epochs
+  Proto warm official s1: best val AUROC=0.806 after 5 epochs
+  Proto joint official s1: best val AUROC=0.947 after 20 epochs
+  Proto after push official s1: val AUROC=0.922
+  Proto last official s1: best val AUROC=0.942 after 15 epochs
+  CNN official s2: best val AUROC=0.987 after 14 epochs
+  ViT official s2: best val AUROC=0.978 after 18 epochs
+  Proto warm official s2: best val AUROC=0.825 after 5 epochs
+  Proto joint official s2: best val AUROC=0.931 after 22 epochs
+  Proto after push official s2: val AUROC=0.835
+  Proto last official s2: best val AUROC=0.906 after 15 epochs
+  CNN official s3: best val AUROC=0.962 after 10 epochs
+  ViT official s3: best val AUROC=0.982 after 15 epochs
+  Proto warm official s3: best val AUROC=0.800 after 5 epochs
+  Proto joint official s3: best val AUROC=0.952 after 25 epochs
+  Proto after push official s3: val AUROC=0.912
+  Proto last official s3: best val AUROC=0.919 after 15 epochs
+  CNN official s4: best val AUROC=0.992 after 23 epochs
+  ViT official s4: best val AUROC=0.989 after 27 epochs
+  Proto warm official s4: best val AUROC=0.726 after 5 epochs
+  Proto joint official s4: best val AUROC=0.896 after 17 epochs
+  Proto after push official s4: val AUROC=0.821
+  Proto last official s4: best val AUROC=0.805 after 15 epochs
+  CNN dedup s0: best val AUROC=0.994 after 39 epochs
+  ViT dedup s0: best val AUROC=0.976 after 28 epochs
+  Proto warm dedup s0: best val AUROC=0.830 after 5 epochs
+  Proto joint dedup s0: best val AUROC=0.955 after 11 epochs
+  Proto after push dedup s0: val AUROC=0.887
+  Proto last dedup s0: best val AUROC=0.902 after 15 epochs
+  CNN dedup s1: best val AUROC=0.963 after 16 epochs
+  ViT dedup s1: best val AUROC=0.967 after 13 epochs
+  Proto warm dedup s1: best val AUROC=0.738 after 5 epochs
+  Proto joint dedup s1: best val AUROC=0.960 after 17 epochs
+  Proto after push dedup s1: val AUROC=0.833
+  Proto last dedup s1: best val AUROC=0.882 after 15 epochs
+  CNN dedup s2: best val AUROC=0.984 after 11 epochs
+  ViT dedup s2: best val AUROC=0.980 after 25 epochs
+  Proto warm dedup s2: best val AUROC=0.835 after 5 epochs
+  Proto joint dedup s2: best val AUROC=0.935 after 13 epochs
+  Proto after push dedup s2: val AUROC=0.739
+  Proto last dedup s2: best val AUROC=0.791 after 15 epochs
+  CNN dedup s3: best val AUROC=0.968 after 20 epochs
+  ViT dedup s3: best val AUROC=0.959 after 16 epochs
+  Proto warm dedup s3: best val AUROC=0.807 after 5 epochs
+  Proto joint dedup s3: best val AUROC=0.972 after 12 epochs
+  Proto after push dedup s3: val AUROC=0.650
+  Proto last dedup s3: best val AUROC=0.683 after 15 epochs
+  CNN dedup s4: best val AUROC=0.970 after 19 epochs
+  ViT dedup s4: best val AUROC=0.976 after 11 epochs
+  Proto warm dedup s4: best val AUROC=0.818 after 5 epochs
+  Proto joint dedup s4: best val AUROC=0.949 after 11 epochs
+  Proto after push dedup s4: val AUROC=0.711
+  Proto last dedup s4: best val AUROC=0.769 after 15 epochs
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp1_runs.csv (30 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp1_subsets.csv (90 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp1_summary.csv (6 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp1_subgroup_effects.csv (45 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp2_prototypes.csv (60 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp2_sanity.csv (6 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp2_deletion.csv (462 rows)
+share of prototypes whose source image has marks: {0: 0.2, 1: 0.15, 2: 0.1}
+deletion: mean drop top=0.829 random=0.150 Wilcoxon p=1.11e-05
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/prototypes.png (+ .pdf)
+  VAE epoch 30/150: loss 8989.2
+  VAE epoch 60/150: loss 9166.3
+  VAE epoch 90/150: loss 8653.3
+  VAE epoch 120/150: loss 8774.6
+  VAE epoch 150/150: loss 9083.0
+  trained VAE
+  AE class 0 epoch 12/60: loss 9684.3
+  AE class 0 epoch 24/60: loss 9102.3
+  AE class 0 epoch 36/60: loss 8712.9
+  AE class 0 epoch 48/60: loss 9365.2
+  AE class 0 epoch 60/60: loss 8724.3
+  trained AE class 0
+  AE class 1 epoch 12/60: loss 8615.9
+  AE class 1 epoch 24/60: loss 8388.0
+  AE class 1 epoch 36/60: loss 8136.7
+  AE class 1 epoch 48/60: loss 8275.0
+  AE class 1 epoch 60/60: loss 8236.8
+  trained AE class 1
+VAE test reconstruction: MSE=0.0066 PSNR=21.78 dB
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/vae_quality.csv (1 rows)
+  counterfactuals: seed 0 CNN query 10/60
+  counterfactuals: seed 0 CNN query 20/60
+  counterfactuals: seed 0 CNN query 30/60
+  counterfactuals: seed 0 CNN query 40/60
+  counterfactuals: seed 0 CNN query 50/60
+  counterfactuals: seed 0 CNN query 60/60
+  counterfactuals: seed 0 ProtoNet query 10/60
+  counterfactuals: seed 0 ProtoNet query 20/60
+  counterfactuals: seed 0 ProtoNet query 30/60
+  counterfactuals: seed 0 ProtoNet query 40/60
+  counterfactuals: seed 0 ProtoNet query 50/60
+  counterfactuals: seed 0 ProtoNet query 60/60
+  counterfactuals: seed 1 CNN query 10/60
+  counterfactuals: seed 1 CNN query 20/60
+  counterfactuals: seed 1 CNN query 30/60
+  counterfactuals: seed 1 CNN query 40/60
+  counterfactuals: seed 1 CNN query 50/60
+  counterfactuals: seed 1 CNN query 60/60
+  counterfactuals: seed 1 ProtoNet query 10/60
+  counterfactuals: seed 1 ProtoNet query 20/60
+  counterfactuals: seed 1 ProtoNet query 30/60
+  counterfactuals: seed 1 ProtoNet query 40/60
+  counterfactuals: seed 1 ProtoNet query 50/60
+  counterfactuals: seed 1 ProtoNet query 60/60
+  counterfactuals: seed 2 CNN query 10/60
+  counterfactuals: seed 2 CNN query 20/60
+  counterfactuals: seed 2 CNN query 30/60
+  counterfactuals: seed 2 CNN query 40/60
+  counterfactuals: seed 2 CNN query 50/60
+  counterfactuals: seed 2 CNN query 60/60
+  counterfactuals: seed 2 ProtoNet query 10/60
+  counterfactuals: seed 2 ProtoNet query 20/60
+  counterfactuals: seed 2 ProtoNet query 30/60
+  counterfactuals: seed 2 ProtoNet query 40/60
+  counterfactuals: seed 2 ProtoNet query 50/60
+  counterfactuals: seed 2 ProtoNet query 60/60
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp3_cf_per_query.csv (1080 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp4_agreement.csv (540 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp3_cf_summary.csv (6 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp3_paired_tests.csv (16 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp4_agreement_tests.csv (3 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/conditions.png (+ .pdf)
+  error-detection CNN s0 clean: 18 errors / 154, 81 s
+  error-detection CNN s0 speckle: 30 errors / 154, 81 s
+  error-detection CNN s0 blur: 43 errors / 154, 81 s
+  error-detection CNN s0 low contrast: 26 errors / 154, 82 s
+  error-detection CNN s1 clean: 24 errors / 154, 81 s
+  error-detection CNN s1 speckle: 42 errors / 154, 80 s
+  error-detection CNN s1 blur: 47 errors / 154, 81 s
+  error-detection CNN s1 low contrast: 18 errors / 154, 81 s
+  error-detection CNN s2 clean: 27 errors / 154, 80 s
+  error-detection CNN s2 speckle: 29 errors / 154, 81 s
+  error-detection CNN s2 blur: 37 errors / 154, 81 s
+  error-detection CNN s2 low contrast: 32 errors / 154, 81 s
+  error-detection ViT s0 clean: 25 errors / 154, 95 s
+  error-detection ViT s0 speckle: 29 errors / 154, 96 s
+  error-detection ViT s0 blur: 58 errors / 154, 97 s
+  error-detection ViT s0 low contrast: 35 errors / 154, 97 s
+  error-detection ViT s1 clean: 35 errors / 154, 98 s
+  error-detection ViT s1 speckle: 42 errors / 154, 96 s
+  error-detection ViT s1 blur: 67 errors / 154, 96 s
+  error-detection ViT s1 low contrast: 45 errors / 154, 96 s
+  error-detection ViT s2 clean: 21 errors / 154, 95 s
+  error-detection ViT s2 speckle: 32 errors / 154, 95 s
+  error-detection ViT s2 blur: 47 errors / 154, 95 s
+  error-detection ViT s2 low contrast: 46 errors / 154, 95 s
+  error-detection ProtoNet s0 clean: 50 errors / 154, 80 s
+  error-detection ProtoNet s0 speckle: 47 errors / 154, 80 s
+  error-detection ProtoNet s0 blur: 55 errors / 154, 81 s
+  error-detection ProtoNet s0 low contrast: 76 errors / 154, 82 s
+  error-detection ProtoNet s1 clean: 37 errors / 154, 82 s
+  error-detection ProtoNet s1 speckle: 39 errors / 154, 84 s
+  error-detection ProtoNet s1 blur: 49 errors / 154, 83 s
+  error-detection ProtoNet s1 low contrast: 68 errors / 154, 81 s
+  error-detection ProtoNet s2 clean: 64 errors / 154, 80 s
+  error-detection ProtoNet s2 speckle: 45 errors / 154, 80 s
+  error-detection ProtoNet s2 blur: 68 errors / 154, 80 s
+  error-detection ProtoNet s2 low contrast: 88 errors / 154, 83 s
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_per_image.csv (5544 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_detection_per_setting.csv (396 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_delta_per_setting.csv (36 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_detection_summary.csv (132 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_hypothesis_tests.csv (1 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_exploratory_per_setting.csv (36 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_exploratory_summary.csv (1 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/tables/exp5_marks_clean.csv (6 rows)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/fig_overview.png (+ .pdf)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/cf_examples.png (+ .pdf)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/nsga_front.png (+ .pdf)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/fd_benchmark.png (+ .pdf)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/fd_hypothesis.png (+ .pdf)
+saved /content/drive/MyDrive/BUS_results_v2_rerun/figures/risk_coverage.png (+ .pdf)
+results archive: packing tables, figures, summary and log

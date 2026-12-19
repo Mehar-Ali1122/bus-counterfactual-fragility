@@ -1,0 +1,34 @@
+analysis,quantity,value,n_settings,source
+internal (36 settings),best single detector: trust score,25,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best single detector: ensemble std,7,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best single detector: TTA std,2,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best single detector: flip cost,2,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best of the five baselines: trust score,26,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best of the five baselines: ensemble std,7,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),best of the five baselines: TTA std,3,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),flip cost AUROC > margin AUROC,20,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),flip cost AUROC > best single baseline AUROC,2,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),trust score AUROC > flip cost AUROC,34,36,results/internal/tables/exp5_detection_per_setting.csv
+internal (36 settings),combined base AUROC < best single baseline AUROC,23,36,results/internal/tables/exp5_detection_per_setting.csv
+external (18 settings),best single detector: flip cost,5,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best single detector: trust score,5,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best single detector: ensemble std,4,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best single detector: TTA std,4,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best of the five baselines: ensemble std,6,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best of the five baselines: trust score,6,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best of the five baselines: TTA std,5,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),best of the five baselines: margin,1,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),flip cost AUROC > margin AUROC,15,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),flip cost AUROC > best single baseline AUROC,5,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),trust score AUROC > flip cost AUROC,11,18,results/external/tables/ext_detection_per_setting.csv
+external (18 settings),combined base AUROC < best single baseline AUROC,5,18,results/external/tables/ext_detection_per_setting.csv
+BUS-BRA / CNN (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.904,3,results/external/tables/ext_fd_per_image.csv
+BUS-BRA / ProtoNet (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.642,3,results/external/tables/ext_fd_per_image.csv
+BUS-BRA / ViT (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.54,3,results/external/tables/ext_fd_per_image.csv
+BrEaST / CNN (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.799,3,results/external/tables/ext_fd_per_image.csv
+BrEaST / ProtoNet (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.629,3,results/external/tables/ext_fd_per_image.csv
+BrEaST / ViT (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.393,3,results/external/tables/ext_fd_per_image.csv
+internal / CNN (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.29,3,results/external/tables/ext_fd_per_image.csv
+internal / ProtoNet (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.199,3,results/external/tables/ext_fd_per_image.csv
+internal / ViT (3 seeds pooled),"share of errors that are missed malignancies (y=1, pred=0)",0.259,3,results/external/tables/ext_fd_per_image.csv
+ProtoNet training (10 runs: 2 splits x 5 seeds),runs whose validation AUROC fell after the prototype push,10,10,results/internal/run_log.txt

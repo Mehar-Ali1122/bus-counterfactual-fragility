@@ -1,0 +1,64 @@
+{
+  "title": "Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "description": "<p>Code, result tables and figures for a study of counterfactual flip cost as a misclassification signal for breast ultrasound classifiers. Counterfactuals are searched with NSGA-II in the latent space of a variational autoencoder; flip cost is the smallest pixel change among valid counterfactuals. The release contains three Google Colab notebooks (blinded annotation-mark labelling, the internal study on BreastMNIST, and external validation on BUS-BRA and BrEaST with frozen models), every result table and figure written by those notebooks, the run logs and software environment of the reported runs, and a script that computes the secondary counts reported in the paper. No ultrasound images are redistributed; see DATA.md for the official sources. Result tables, figures and mark labels are licensed CC BY 4.0; code is licensed MIT.</p>",
+  "creators": [
+    {
+      "name": "Ali, Mehar",
+      "affiliation": "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan",
+      "orcid": "0009-0009-0564-7261"
+    },
+    {
+      "name": "Khan, Saira",
+      "affiliation": "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan",
+      "orcid": "0009-0008-0230-6173"
+    },
+    {
+      "name": "Akram, Rafia",
+      "affiliation": "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan",
+      "orcid": "0009-0002-6704-3702"
+    },
+    {
+      "name": "Iftikhar, Muhammad Ahsan",
+      "affiliation": "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan"
+    }
+  ],
+  "keywords": [
+    "breast ultrasound",
+    "counterfactual explanations",
+    "failure detection",
+    "misclassification detection",
+    "explainable artificial intelligence",
+    "external validation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41597-022-01721-8",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.dib.2019.104863",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.8231412",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7937/9wkk-q141",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

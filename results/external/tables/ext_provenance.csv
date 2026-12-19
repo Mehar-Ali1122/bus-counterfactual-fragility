@@ -1,0 +1,4 @@
+dataset,file,url,bytes,md5,md5_expected,md5_match,data_doi,paper_doi,licence
+BUS-BRA,BUSBRA.zip,https://zenodo.org/records/8231412/files/BUSBRA.zip?download=1,133917740,1f8b2be6476d58fc97bfb5e5a1ea9bab,1f8b2be6476d58fc97bfb5e5a1ea9bab,True,10.5281/zenodo.8231412,10.1002/mp.16812,CC BY 4.0
+BrEaST,BrEaST-Lesions_USG-images_and_masks-Dec-15-2023.zip,https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions_USG-images_and_masks-Dec-15-2023.zip,69862076,ee4a7b28dc1d79eb69ec84cf40337f23,,,10.7937/9wkk-q141,10.1038/s41597-024-02984-z,CC BY 4.0
+BrEaST,BrEaST-Lesions-USG-clinical-data-Dec-15-2023.xlsx,https://www.cancerimagingarchive.net/wp-content/uploads/BrEaST-Lesions-USG-clinical-data-Dec-15-2023.xlsx,40173,ff623adc4018e34941d31616bb1b2e51,,,10.7937/9wkk-q141,10.1038/s41597-024-02984-z,CC BY 4.0

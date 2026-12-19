@@ -1,0 +1,47 @@
+# Automatic results summary
+
+- Near-duplicate pairs (r ≥ 0.98): 102; train–test pairs: 33; label-conflicting pairs: 4. Official test images with a train duplicate: 25/156.
+- Marks by class: normal/benign 164/570 (28.8%); malignant 42/210 (20.0%); odds ratio 0.62, Fisher p = 0.0135.
+- Dedup split (stratified group split, seed 2027): train 145/541 malignant (26.8%), val 21/78 malignant (26.9%), test 41/154 malignant (26.6%); overall 26.8%.
+- CNN on dedup split: AUROC 0.928 ± 0.012, balanced accuracy 0.848 ± 0.031, ECE 0.079 ± 0.023 (5 seeds).
+- ProtoNet on dedup split: AUROC 0.755 ± 0.069, balanced accuracy 0.697 ± 0.031, ECE 0.194 ± 0.045 (5 seeds).
+- ViT on dedup split: AUROC 0.923 ± 0.029, balanced accuracy 0.829 ± 0.047, ECE 0.101 ± 0.023 (5 seeds).
+- CNN on official split: AUROC 0.913 ± 0.027, balanced accuracy 0.863 ± 0.035, ECE 0.097 ± 0.024 (5 seeds).
+- ProtoNet on official split: AUROC 0.782 ± 0.047, balanced accuracy 0.752 ± 0.098, ECE 0.138 ± 0.039 (5 seeds).
+- ViT on official split: AUROC 0.920 ± 0.017, balanced accuracy 0.827 ± 0.034, ECE 0.084 ± 0.008 (5 seeds).
+- AUROC difference, leaked vs not leaked (CNN, official): mean -0.104; CI excludes 0 in 0/5 seeds.
+- AUROC difference, leaked vs not leaked (ProtoNet, official): mean +0.017; CI excludes 0 in 1/5 seeds.
+- AUROC difference, leaked vs not leaked (ViT, official): mean -0.072; CI excludes 0 in 0/5 seeds.
+- AUROC difference, marks vs no marks (CNN, dedup): mean +0.054; CI excludes 0 in 1/5 seeds.
+- AUROC difference, marks vs no marks (ProtoNet, dedup): mean -0.032; CI excludes 0 in 0/5 seeds.
+- AUROC difference, marks vs no marks (ViT, dedup): mean -0.009; CI excludes 0 in 0/5 seeds.
+- AUROC difference, marks vs no marks (CNN, official): mean +0.054; CI excludes 0 in 1/5 seeds.
+- AUROC difference, marks vs no marks (ProtoNet, official): mean -0.028; CI excludes 0 in 0/5 seeds.
+- AUROC difference, marks vs no marks (ViT, official): mean +0.025; CI excludes 0 in 0/5 seeds.
+- Prototype sanity check (Spearman, original vs randomised maps): seed 0 layer3: 0.002; seed 0 layer2+layer3: -0.041; seed 1 layer3: 0.139; seed 1 layer2+layer3: 0.215; seed 2 layer3: 0.139; seed 2 layer2+layer3: -0.014.
+- Deletion test: blurring the top-10% prototype region lowers the logit by 0.829 vs 0.150 for random pixels.
+- Counterfactuals CNN / Adam-K: valid 100.0%, L1 0.0153, IM1 1.069, kNN plausibility 1.116, diversity 0.0084, time 5.16 s.
+- Counterfactuals CNN / LatentShift: valid 70.6%, L1 0.0382, IM1 1.034, kNN plausibility 1.083, diversity nan, time 0.01 s.
+- Counterfactuals CNN / NSGA-II-K: valid 85.0%, L1 0.0321, IM1 1.039, kNN plausibility 0.962, diversity 0.0281, time 0.66 s.
+- Counterfactuals ProtoNet / Adam-K: valid 100.0%, L1 0.0071, IM1 1.025, kNN plausibility 1.098, diversity 0.0088, time 5.05 s.
+- Counterfactuals ProtoNet / LatentShift: valid 56.1%, L1 0.0119, IM1 1.007, kNN plausibility 1.095, diversity nan, time 0.01 s.
+- Counterfactuals ProtoNet / NSGA-II-K: valid 100.0%, L1 0.0219, IM1 1.014, kNN plausibility 0.949, diversity 0.0231, time 0.66 s.
+- Edit–prototype IoU (Adam-K): 0.111 vs random 0.072 (Wilcoxon p = 7.04e-08).
+- Edit–prototype IoU (LatentShift): 0.104 vs random 0.074 (Wilcoxon p = 0.000499).
+- Edit–prototype IoU (NSGA-II-K): 0.071 vs random 0.058 (Wilcoxon p = 0.00204).
+- Error detection CNN/blur (AUROC): margin 0.695, ensemble std 0.819, trust score 0.789, flip cost 0.663, combined base 0.866, combined base + CF 0.866, TTA std 0.763, kNN distance 0.701, dispersion 0.579.
+- Error detection CNN/clean (AUROC): margin 0.830, ensemble std 0.869, trust score 0.883, flip cost 0.802, combined base 0.889, combined base + CF 0.889, TTA std 0.837, kNN distance 0.799, dispersion 0.731.
+- Error detection CNN/low contrast (AUROC): margin 0.739, ensemble std 0.830, trust score 0.827, flip cost 0.738, combined base 0.850, combined base + CF 0.845, TTA std 0.795, kNN distance 0.715, dispersion 0.559.
+- Error detection CNN/speckle (AUROC): margin 0.765, ensemble std 0.741, trust score 0.796, flip cost 0.725, combined base 0.801, combined base + CF 0.798, TTA std 0.697, kNN distance 0.729, dispersion 0.687.
+- Error detection ProtoNet/blur (AUROC): margin 0.596, ensemble std 0.580, trust score 0.788, flip cost 0.629, combined base 0.781, combined base + CF 0.778, TTA std 0.616, kNN distance 0.585, dispersion 0.491.
+- Error detection ProtoNet/clean (AUROC): margin 0.597, ensemble std 0.609, trust score 0.792, flip cost 0.697, combined base 0.811, combined base + CF 0.819, TTA std 0.655, kNN distance 0.581, dispersion 0.432.
+- Error detection ProtoNet/low contrast (AUROC): margin 0.597, ensemble std 0.592, trust score 0.775, flip cost 0.564, combined base 0.757, combined base + CF 0.745, TTA std 0.564, kNN distance 0.528, dispersion 0.472.
+- Error detection ProtoNet/speckle (AUROC): margin 0.608, ensemble std 0.574, trust score 0.714, flip cost 0.733, combined base 0.692, combined base + CF 0.720, TTA std 0.680, kNN distance 0.594, dispersion 0.484.
+- Error detection ViT/blur (AUROC): margin 0.577, ensemble std 0.779, trust score 0.900, flip cost 0.643, combined base 0.893, combined base + CF 0.890, TTA std 0.823, kNN distance 0.830, dispersion 0.635.
+- Error detection ViT/clean (AUROC): margin 0.690, ensemble std 0.874, trust score 0.917, flip cost 0.724, combined base 0.921, combined base + CF 0.915, TTA std 0.851, kNN distance 0.820, dispersion 0.647.
+- Error detection ViT/low contrast (AUROC): margin 0.672, ensemble std 0.817, trust score 0.909, flip cost 0.688, combined base 0.909, combined base + CF 0.906, TTA std 0.802, kNN distance 0.812, dispersion 0.555.
+- Error detection ViT/speckle (AUROC): margin 0.629, ensemble std 0.803, trust score 0.866, flip cost 0.727, combined base 0.868, combined base + CF 0.863, TTA std 0.826, kNN distance 0.826, dispersion 0.641.
+- H1: flip-cost AUROC CI above 0.5 in 31/36 settings.
+- H2: over 36 settings, mean ΔAUROC (base + CF − base) -0.000 (Wilcoxon p = 0.968); CI above 0 in 1, below 0 in 2; Spearman ρ(margin AUROC, ΔAUROC) = 0.302 (95% CI -0.063 to 0.627, p = 0.073).
+- Exploratory (not pre-specified): no valid counterfactual for 10.8% of clean images on average; on images with a valid counterfactual, mean AUROC flip cost 0.674 vs margin 0.647; with the raw score added to the base, mean ΔAUROC -0.000; Spearman ρ(base AUROC, ΔAUROC) = -0.103 (p = 0.549); median width of the per-setting ΔAUROC CI 0.025.
+- Pretrained ResNet-18: True; pretrained ViT: True. Smoke test: False.

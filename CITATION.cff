@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/Mehar-Ali1122/bus-counterfactual-fragility"
+authors:
+  - family-names: Ali
+    given-names: Mehar
+    email: alimehron@gmail.com
+    orcid: "https://orcid.org/0009-0009-0564-7261"
+    affiliation: "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
+  - family-names: Khan
+    given-names: Saira
+    orcid: "https://orcid.org/0009-0008-0230-6173"
+    affiliation: "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan"
+  - family-names: Akram
+    given-names: Rafia
+    orcid: "https://orcid.org/0009-0002-6704-3702"
+    affiliation: "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan"
+  - family-names: Iftikhar
+    given-names: Muhammad Ahsan
+    affiliation: "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan"
+abstract: >-
+  Code, result tables and figures for a study of counterfactual flip cost
+  (the smallest valid NSGA-II counterfactual in a variational autoencoder
+  latent space) as a misclassification signal for breast ultrasound
+  classifiers (ResNet-18, ViT-Tiny, prototype network). Includes a
+  near-duplicate and annotation-mark audit of BreastMNIST, a comparison of
+  counterfactual search methods, an error-detection benchmark under four
+  image conditions, and external validation on BUS-BRA and BrEaST.
+keywords:
+  - breast ultrasound
+  - counterfactual explanations
+  - failure detection
+  - misclassification detection
+  - explainable artificial intelligence
+  - external validation
+references:
+  - type: article
+    title: "MedMNIST v2 - A large-scale lightweight benchmark for 2D and 3D biomedical image classification"
+    authors:
+      - family-names: Yang
+        given-names: Jiancheng
+      - name: "et al."
+    journal: "Scientific Data"
+    volume: 10
+    start: 41
+    year: 2023
+    doi: 10.1038/s41597-022-01721-8
+  - type: article
+    title: "Dataset of breast ultrasound images"
+    authors:
+      - family-names: Al-Dhabyani
+        given-names: Walid
+      - name: "et al."
+    journal: "Data in Brief"
+    volume: 28
+    start: 104863
+    year: 2020
+    doi: 10.1016/j.dib.2019.104863
+  - type: data
+    title: "BUS-BRA: A breast ultrasound dataset for assessing computer-aided diagnosis systems"
+    authors:
+      - family-names: Gómez-Flores
+        given-names: Wilfrido
+      - name: "et al."
+    doi: 10.5281/zenodo.8231412
+  - type: data
+    title: "Breast-Lesions-USG (BrEaST)"
+    authors:
+      - family-names: Pawłowska
+        given-names: Anna
+      - name: "et al."
+    doi: 10.7937/9wkk-q141

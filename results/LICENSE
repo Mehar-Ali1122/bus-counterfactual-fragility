@@ -1,0 +1,10 @@
+The result tables, figures, summaries and logs in this folder, and the
+annotation-mark labels in ../data/, are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Mehar Ali, Saira Khan, Rafia Akram, Muhammad Ahsan Iftikhar
+
+Figures that show example ultrasound images reproduce images from BreastMNIST
+(derived from BUSI), BUS-BRA and BrEaST. Those images remain under the terms of
+their original datasets; see ../DATA.md for sources and citations.

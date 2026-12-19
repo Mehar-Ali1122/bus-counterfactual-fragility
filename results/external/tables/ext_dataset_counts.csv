@@ -1,0 +1,3 @@
+dataset,files_listed,images_loaded,patients,malignant_images,non_malignant_images,label_benign,label_malignant,malignant_patients,benign_or_normal_patients,devices,patient_column,device_column,paper_counts,median_height,median_width,label_normal
+BUS-BRA,1875,1875,1064,607,1268,1268,607,342,722,4,Case,Device,"{""images"": 1875, ""patients"": 1064, ""benign_patients"": 722, ""malignant_patients"": 342}",383.0,286.0,
+BrEaST,256,256,256,98,158,154,98,98,158,1,CaseID,,"{""images"": 256, ""patients"": 256, ""benign"": 154, ""malignant"": 98, ""normal"": 4}",537.0,545.0,4.0

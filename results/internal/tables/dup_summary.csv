@@ -1,0 +1,7 @@
+pair,n_pairs,n_label_conflict
+train-test,33,3
+train-val,21,0
+val-test,4,1
+train-train,43,0
+val-val,0,0
+test-test,1,0

@@ -1,0 +1,4 @@
+dataset,n_images,max_r_vs_breastmnist,pairs_vs_breastmnist,images_with_breastmnist_copy,within_pairs,within_pairs_same_patient,within_pairs_different_patient,within_pairs_label_conflict,max_r_between
+BUS-BRA,1875.0,0.8999046087265015,0.0,0.0,0,0.0,0.0,0.0,
+BrEaST,256.0,0.8647857308387756,0.0,0.0,0,0.0,0.0,0.0,
+BUS-BRA vs BrEaST,,,,,0,,,,0.8386823534965515

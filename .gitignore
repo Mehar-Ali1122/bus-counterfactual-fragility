@@ -1,0 +1,12 @@
+# local runs and caches
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.npz
+cache/
+models/
+# datasets are never committed (see DATA.md)
+BUSBRA/
+BrEaST*/
+*.zip
