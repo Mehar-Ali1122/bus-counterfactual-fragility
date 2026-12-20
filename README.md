@@ -22,6 +22,16 @@ Main findings, all taken from the tables in `results/` (see [RESULTS.md](RESULTS
 * Feature-space detectors, above all the trust score, matched or exceeded flip cost in most settings. The one consistent gain from counterfactual signals was for ResNet-18 on BUS-BRA (ΔAUROC +0.018 to +0.045 across three seeds), where most errors were missed cancers.
 * An audit of BreastMNIST found 102 near-duplicate image pairs, 25 of 156 official test images with a near-copy in the training set, and 4 label-conflicting pairs. Annotation marks (calipers, text) appeared in 206 of 780 images (Cohen's κ = 0.983 between two blinded raters), with no evidence that the classifiers relied on them.
 
+## Study design
+
+![Fig. 1. Overview of the study](figures/Fig1.png)
+
+*Fig. 1. Overview of the study: data audit, classifiers, counterfactual search in the VAE latent space, error detection and external test.*
+
+![Fig. 2. The method step by step](figures/Fig2.png)
+
+*Fig. 2. The method as a sequence of steps, from classifying the query image to the tests of H1 and H2. Full captions for all manuscript figures are in [figures/README.md](figures/README.md).*
+
 ## Repository layout
 
 ```
@@ -31,6 +41,9 @@ notebooks/
   BUS_External_Validation.ipynb                frozen models on BUS-BRA and BrEaST
 data/
   BUS_mark_labels.csv, BUS_mark_labels_rater2.csv, BUS_mark_kappa.csv   manual mark labels (no images)
+figures/
+  Fig1 to Fig8 (.png, .pdf), README.md                manuscript figures with captions
+  source/                                             scripts and image tiles that draw them
 scripts/
   derived_results.py                           secondary counts computed from the released tables
 results/
