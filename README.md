@@ -87,7 +87,7 @@ Software versions of the reported runs are in `environment/` and summarised in `
 
 If you use this code or the results, please cite the archived release and the datasets listed in [DATA.md](DATA.md):
 
-Ali M, Khan S, Akram R, Iftikhar MA. Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25411356
+Ali M, Khan S, Akram R, Iftikhar MA. Counterfactual fragility as a misclassification signal in breast ultrasound classifiers: code and results. Zenodo; 2026. https://doi.org/10.5281/zenodo.25411356
 
 Machine-readable citation metadata is in `CITATION.cff`.
 
