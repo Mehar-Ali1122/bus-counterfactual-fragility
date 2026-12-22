@@ -47,7 +47,7 @@ Malignant prevalence is 32.4% in BUS-BRA (607/1,875) and 38.3% in BrEaST (98/256
 
 ## 3. Prototype checks (ProtoNet, de-duplicated split)
 
-* Model-randomisation check: mean Spearman correlation between original and randomised activation maps 0.002 to 0.215 across seeds and randomised layers (`int/exp2_sanity.csv`).
+* Model-randomisation check: mean Spearman correlation between original and randomised activation maps −0.041 to 0.215 across seeds and randomised layers (all six values below 0.22) (`int/exp2_sanity.csv`).
 * Deletion test: blurring the top 10% prototype region lowers the logit by 0.829 on average, versus 0.150 for random pixels (Wilcoxon p = 1.11 × 10⁻⁵; `run_log.txt`, `int/exp2_deletion.csv`).
 * Validation AUROC fell after the prototype projection step in 10 of 10 runs (`run_log.txt`; `der/derived_results.csv`).
 
